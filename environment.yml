@@ -1,0 +1,11 @@
+name: origo_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy>=1.23,<2
+  - pip
+  - pip:
+    - mediapipe==0.10.21
+    - opencv-contrib-python==4.11.0.86
